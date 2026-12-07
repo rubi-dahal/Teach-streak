@@ -1,0 +1,24 @@
+# Render Blueprint: one web service that runs the API and serves the built app.
+# Deploy: https://render.com/deploy?repo=https://github.com/rubi-dahal/Teach-streak
+services:
+  - type: web
+    name: teachstreak
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: TOPIC_ENGINE
+        value: claude
+      # Optional. Leave blank to use the offline topic bank; you can add them later
+      # under the service's Environment tab.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: GOOGLE_CX
+        sync: false

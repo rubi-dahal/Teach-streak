@@ -3,6 +3,9 @@
 import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import rateLimit from 'express-rate-limit';
 import topicsRouter from './routes/topics.js';
 import feedbackRouter from './routes/feedback.js';
@@ -17,8 +20,13 @@ for (const k of ['ANTHROPIC_API_KEY', 'GOOGLE_API_KEY', 'GOOGLE_CX']) {
 const app = express();
 const PORT = Number(process.env.PORT) || 4100;
 
-// CORS: allow configured origins, otherwise any localhost origin (dev).
-const allowed = (process.env.CORS_ORIGINS || '')
+// Behind Render's (or any) proxy: use the real client IP for rate limiting.
+app.set('trust proxy', 1);
+
+// CORS: allow configured origins plus this service's own public URL,
+// otherwise any localhost origin (dev). Same-origin requests always work.
+const allowed = [process.env.CORS_ORIGINS, process.env.RENDER_EXTERNAL_URL]
+  .join(',')
   .split(',')
   .map((s) => s.trim())
   .filter(Boolean);
@@ -55,6 +63,19 @@ app.get('/api/health', (_req, res) => {
 });
 app.use('/api/topics', topicLimiter, topicsRouter);
 app.use('/api/feedback', feedbackLimiter, feedbackRouter);
+
+app.use('/api', (_req, res) => res.status(404).json({ error: 'Not found' }));
+
+// Production: serve the built React app from client/dist (one service, one URL).
+const dist = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'client', 'dist');
+if (existsSync(dist)) {
+  app.use(express.static(dist, { index: false, maxAge: '1h' }));
+  // Any other GET is a client-side route (/progress, /speak, ...): send the app.
+  app.use((req, res, next) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+    res.sendFile(path.join(dist, 'index.html'));
+  });
+}
 
 app.use((err, _req, res, _next) => {
   console.error('[server] unhandled error:', err.message);

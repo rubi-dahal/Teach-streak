@@ -3,12 +3,16 @@
   "version": "1.0.0",
   "private": true,
   "description": "Learn one topic. Teach it in 5 minutes. Never break the streak.",
+  "engines": {
+    "node": ">=22.12"
+  },
   "scripts": {
-    "postinstall": "npm install --prefix server && npm install --prefix client && node scripts/ensure-env.mjs",
+    "postinstall": "npm install --prefix server && npm install --prefix client --include=dev && node scripts/ensure-env.mjs",
     "setup": "npm install",
     "dev": "concurrently -n server,client -c yellow,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
-    "start": "npm run build --prefix client && concurrently -n server,client -c yellow,cyan \"npm start --prefix server\" \"npm run preview --prefix client\"",
     "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "prod": "npm run build && npm start",
     "test": "npm test --prefix server && npm test --prefix client",
     "topics": "node scripts/build-topics.mjs"
   },
