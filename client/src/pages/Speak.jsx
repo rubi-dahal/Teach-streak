@@ -77,16 +77,16 @@ export default function Speak() {
   return (
     <div>
       <PageHeader title="Speak" subtitle={entry?.topic || 'Explain today\'s topic in 5 minutes'} back="/" />
-      <div className="space-y-4 px-4">
+      <div className="space-y-4 px-4 lg:space-y-6 lg:px-0">
         {!entry?.topic && <Notice tone="warn">No topic chosen yet — pick one on the Today screen first.</Notice>}
 
         {loading ? (
           <p className="muted">Loading…</p>
         ) : saved && !rerecord ? (
-          <section className="card space-y-3">
+          <section className="card space-y-3 lg:mx-auto lg:max-w-4xl">
             <div className="flex items-center justify-between">
-              <h2 className="font-semibold">Today's video</h2>
-              <span className="muted text-xs">
+              <h2 className="font-bold">Today's video</h2>
+              <span className="rounded-full bg-lavender-100 px-2.5 py-0.5 text-xs font-semibold text-lavender-800 dark:bg-lavender-400/15 dark:text-lavender-200">
                 {Math.floor((saved.durationSec || 0) / 60)}:{String((saved.durationSec || 0) % 60).padStart(2, '0')} · {formatBytes(saved.size)}
               </span>
             </div>
@@ -106,21 +106,24 @@ export default function Speak() {
           </>
         )}
 
-        <section className="card">
-          <form onSubmit={saveLink} className="space-y-2">
-            <label className="label" htmlFor="link">Or paste a YouTube / LinkedIn link</label>
-            <div className="flex gap-2">
-              <input id="link" className="input" type="url" placeholder="https://youtu.be/…" value={link} onChange={(e) => setLink(e.target.value)} />
-              <button className="btn-secondary shrink-0" type="submit">Save</button>
-            </div>
-            {linkMsg && <p className="muted text-sm">{linkMsg}</p>}
-          </form>
-        </section>
-
-        <button className="btn-primary w-full py-4 text-base" onClick={() => nav('/rate')} disabled={!entry?.speakDone}>
-          Continue to rating →
-        </button>
-        <p className="muted pb-4 text-center text-xs">Videos are stored only in this browser. Nothing is uploaded.</p>
+        <div className={`space-y-4 lg:grid lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:items-center lg:gap-6 lg:space-y-0 ${saved && !rerecord ? 'lg:mx-auto lg:max-w-4xl' : ''}`}>
+          <section className="card">
+            <form onSubmit={saveLink} className="space-y-2">
+              <label className="label" htmlFor="link">Or paste a YouTube / LinkedIn link</label>
+              <div className="flex gap-2">
+                <input id="link" className="input" type="url" placeholder="https://youtu.be/…" value={link} onChange={(e) => setLink(e.target.value)} />
+                <button className="btn-secondary shrink-0" type="submit">Save</button>
+              </div>
+              {linkMsg && <p className="muted text-sm">{linkMsg}</p>}
+            </form>
+          </section>
+          <div className="space-y-2">
+            <button className="btn-primary w-full py-4 text-base" onClick={() => nav('/rate')} disabled={!entry?.speakDone}>
+              Continue to rating →
+            </button>
+            <p className="muted pb-4 text-center text-xs lg:pb-0">Videos are stored only in this browser. Nothing is uploaded.</p>
+          </div>
+        </div>
       </div>
     </div>
   );

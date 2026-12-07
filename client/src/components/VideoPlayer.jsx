@@ -34,7 +34,7 @@ export default function VideoPlayer({ blob, className = '' }) {
       playsInline
       preload="metadata"
       onLoadedMetadata={onMeta}
-      className={`w-full rounded-xl bg-black ${className}`}
+      className={`w-full rounded-2xl bg-mist-950 ${className}`}
     />
   );
 }

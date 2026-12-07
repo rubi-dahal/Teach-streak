@@ -105,7 +105,7 @@ export default function TopicPicker({ challenge, entry, today, locked }) {
           {entry?.topic ? (
             <h2 className="mt-1 text-xl font-bold leading-snug">{entry.topic}</h2>
           ) : (
-            <h2 className="mt-1 text-xl font-bold text-stone-400">{loading ? 'Finding a topic…' : 'No topic yet'}</h2>
+            <h2 className="mt-1 text-xl font-bold text-mist-400">{loading ? 'Finding a topic…' : 'No topic yet'}</h2>
           )}
           {entry?.topicWhy && <p className="muted mt-1 text-sm">{entry.topicWhy}</p>}
         </div>
@@ -127,14 +127,14 @@ export default function TopicPicker({ challenge, entry, today, locked }) {
       )}
 
       {open && (
-        <div className="mt-4 space-y-3 border-t border-stone-200 pt-4 dark:border-stone-800">
+        <div className="mt-4 space-y-3 border-t border-mist-200 pt-4 dark:border-mist-800">
           {cache?.fallbackReason && cache?.date === today && (
             <Notice tone="warn">Using the offline topic bank: {cache.fallbackReason}</Notice>
           )}
           {error && <Notice tone="error">{error}</Notice>}
           {loading && <p className="muted text-sm">Searching for fresh topics… (web search can take up to a minute)</p>}
           {(candidates || []).map((c) => (
-            <div key={c.title} className={`rounded-xl border p-3 ${entry?.topic === c.title ? 'border-brand-500 bg-brand-50 dark:bg-brand-700/10' : 'border-stone-200 dark:border-stone-800'}`}>
+            <div key={c.title} className={`rounded-2xl border-2 p-4 transition ${entry?.topic === c.title ? 'border-lavender-300 bg-lavender-100 font-semibold text-lavender-900 dark:border-lavender-500/60 dark:bg-lavender-400/15 dark:text-lavender-100' : 'border-mist-200 dark:border-mist-800'}`}>
               <div className="flex items-start justify-between gap-2">
                 <div className="min-w-0">
                   <h3 className="font-semibold">{c.title}</h3>

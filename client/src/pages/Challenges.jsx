@@ -28,7 +28,7 @@ function ChallengeForm({ initial, onSubmit, onCancel, submitLabel }) {
           <span className="label">Template</span>
           <div className="grid grid-cols-2 gap-2">
             {Object.entries(TEMPLATES).map(([k, t]) => (
-              <button type="button" key={k} onClick={() => applyTemplate(k)} className={`rounded-xl border px-3 py-2 text-left text-sm ${form.template === k ? 'border-brand-500 bg-brand-50 dark:bg-brand-700/20' : 'border-stone-300 dark:border-stone-700'}`}>
+              <button type="button" key={k} onClick={() => applyTemplate(k)} className={`rounded-2xl border-2 px-3 py-2.5 transition text-left text-sm ${form.template === k ? 'border-lavender-300 bg-lavender-100 font-semibold text-lavender-900 dark:border-lavender-500/60 dark:bg-lavender-400/15 dark:text-lavender-100' : 'border-mist-200 bg-white/60 hover:border-lavender-200 dark:border-mist-700 dark:bg-mist-900/40'}`}>
                 {k === 'custom' ? 'Custom' : t.name}
               </button>
             ))}
@@ -74,8 +74,8 @@ function CustomTopics({ challenge }) {
   const save = (list) => updateChallenge(challenge.id, { customTopics: list });
 
   return (
-    <div className="mt-3 space-y-2 border-t border-stone-200 pt-3 dark:border-stone-800">
-      <h3 className="text-sm font-semibold">My topics ({topics.filter((t) => !t.done).length} left)</h3>
+    <div className="mt-3 space-y-2 border-t border-mist-200 pt-3 dark:border-mist-800">
+      <h3 className="text-sm font-bold">My topics ({topics.filter((t) => !t.done).length} left)</h3>
       <form
         className="flex gap-2"
         onSubmit={(e) => {
@@ -93,7 +93,7 @@ function CustomTopics({ challenge }) {
           <li key={t.title} className="flex items-center gap-2 text-sm">
             <input type="checkbox" checked={t.done} onChange={() => save(topics.map((x) => (x === t ? { ...x, done: !x.done } : x)))} aria-label={`Mark ${t.title} done`} />
             <span className={`flex-1 ${t.done ? 'muted line-through' : ''}`}>{t.title}</span>
-            <button className="text-xs text-red-600" onClick={() => save(topics.filter((x) => x !== t))}>remove</button>
+            <button className="text-xs text-rose-700 dark:text-rose-300" onClick={() => save(topics.filter((x) => x !== t))}>remove</button>
           </li>
         ))}
       </ul>
@@ -113,10 +113,10 @@ export default function Challenges() {
   return (
     <div>
       <PageHeader title="Challenges" subtitle="Each one has its own streak. No end date." right={!creating && <button className="btn-primary" onClick={() => setCreating(true)}>+ New</button>} />
-      <div className="space-y-3 px-4">
+      <div className="space-y-4 px-4 lg:px-0">
         {creating && (
-          <section className="card">
-            <h2 className="mb-3 font-semibold">New challenge</h2>
+          <section className="card lg:mx-auto lg:max-w-2xl">
+            <h2 className="mb-3 font-bold">New challenge</h2>
             <ChallengeForm
               initial={{ ...TEMPLATES.software, template: 'software', topicMode: 'auto' }}
               submitLabel="Create challenge"
@@ -130,11 +130,12 @@ export default function Challenges() {
           </section>
         )}
 
+        <div className="space-y-4 lg:grid lg:grid-cols-2 lg:items-start lg:gap-6 lg:space-y-0">
         {list.map((c) => {
           const s = statsFor(state, c.id, today);
           const isActive = c.id === state.activeChallengeId;
           return (
-            <section key={c.id} className={`card ${isActive ? 'ring-2 ring-brand-500' : ''} ${c.status !== 'active' ? 'opacity-70' : ''}`}>
+            <section key={c.id} className={`card ${isActive ? 'ring-2 ring-lavender-300 dark:ring-lavender-500/60' : ''} ${c.status !== 'active' ? 'opacity-70' : ''}`}>
               {editing === c.id ? (
                 <ChallengeForm
                   initial={c}
@@ -150,7 +151,7 @@ export default function Challenges() {
                   <div className="flex items-center gap-3">
                     <Flame className="h-10 w-10 shrink-0" lit={s.currentStreak > 0} />
                     <div className="min-w-0 flex-1">
-                      <h2 className="truncate font-semibold">
+                      <h2 className="truncate font-bold">
                         {c.name} {c.status !== 'active' && <span className="muted text-xs font-normal">({c.status})</span>}
                       </h2>
                       <p className="muted truncate text-xs">
@@ -167,7 +168,7 @@ export default function Challenges() {
                     {c.status !== 'active' && <button className="btn-ghost min-h-9 px-3 py-1.5" onClick={() => updateChallenge(c.id, { status: 'active' })}>Resume</button>}
                     {c.status !== 'archived' && <button className="btn-ghost min-h-9 px-3 py-1.5" onClick={() => updateChallenge(c.id, { status: 'archived' })}>Archive</button>}
                     <button
-                      className="btn-ghost min-h-9 px-3 py-1.5 text-red-600"
+                      className="btn-ghost min-h-9 px-3 py-1.5 text-rose-700 dark:text-rose-300"
                       onClick={() => confirm(`Delete "${c.name}" with all its days and saved videos? This cannot be undone.`) && deleteChallenge(c.id)}
                     >
                       Delete
@@ -179,6 +180,7 @@ export default function Challenges() {
             </section>
           );
         })}
+        </div>
         {state.challenges.some((c) => c.status === 'archived') && (
           <button className="btn-ghost w-full" onClick={() => setShowArchived((s) => !s)}>{showArchived ? 'Hide archived' : 'Show archived'}</button>
         )}

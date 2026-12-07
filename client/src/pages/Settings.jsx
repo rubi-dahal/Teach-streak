@@ -96,14 +96,14 @@ export default function Settings() {
   return (
     <div>
       <PageHeader title="Settings" />
-      <div className="space-y-4 px-4">
+      <div className="px-4 lg:columns-2 lg:gap-6 lg:px-0 [&>*]:mb-4 lg:[&>*]:mb-6">
         {msg && <Notice tone={msg.tone}>{msg.text}</Notice>}
 
         <section className="card space-y-3">
-          <h2 className="font-semibold">Appearance</h2>
+          <h2 className="font-bold">Appearance</h2>
           <div className="grid grid-cols-3 gap-2">
             {['light', 'dark', 'system'].map((t) => (
-              <button key={t} onClick={() => setSettings({ theme: t })} className={`rounded-xl border px-3 py-2 text-sm capitalize ${s.theme === t ? 'border-brand-500 bg-brand-50 font-semibold dark:bg-brand-700/20' : 'border-stone-300 dark:border-stone-700'}`}>
+              <button key={t} onClick={() => setSettings({ theme: t })} className={`rounded-2xl border-2 px-3 py-2.5 transition text-sm capitalize ${s.theme === t ? 'border-lavender-300 bg-lavender-100 font-semibold text-lavender-900 dark:border-lavender-500/60 dark:bg-lavender-400/15 dark:text-lavender-100' : 'border-mist-200 bg-white/60 hover:border-lavender-200 dark:border-mist-700 dark:bg-mist-900/40'}`}>
                 {t}
               </button>
             ))}
@@ -111,7 +111,7 @@ export default function Settings() {
         </section>
 
         <section className="card space-y-3">
-          <h2 className="font-semibold">Daily reminder</h2>
+          <h2 className="font-bold">Daily reminder</h2>
           <div className="flex items-center gap-3">
             <input type="time" className="input w-36" value={s.reminderTime} onChange={(e) => setSettings({ reminderTime: e.target.value })} />
             <label className="flex items-center gap-2 text-sm">
@@ -126,7 +126,7 @@ export default function Settings() {
         </section>
 
         <section className="card space-y-3">
-          <h2 className="font-semibold">Topic engine</h2>
+          <h2 className="font-bold">Topic engine</h2>
           <select className="input" value={s.apiMode} onChange={(e) => setSettings({ apiMode: e.target.value })}>
             <option value="claude">Claude with web search {health && !engineOk('claude') ? '(not configured on server)' : ''}</option>
             <option value="google">Google Programmable Search {health && !engineOk('google') ? '(not configured on server)' : ''}</option>
@@ -134,7 +134,7 @@ export default function Settings() {
           </select>
           <div className="text-xs">
             {healthErr ? (
-              <span className="text-amber-600">Server not reachable ({healthErr}). Topics come from the built-in offline bank.</span>
+              <span className="text-butter-700 dark:text-butter-300">Server not reachable ({healthErr}). Topics come from the built-in offline bank.</span>
             ) : health ? (
               <span className="muted">
                 Server online · Claude: {engineOk('claude') ? '✓' : '✗'} · Google: {engineOk('google') ? '✓' : '✗'} · Offline bank: ✓
@@ -151,7 +151,7 @@ export default function Settings() {
         </section>
 
         <section className="card space-y-3">
-          <h2 className="font-semibold">Video storage</h2>
+          <h2 className="font-bold">Video storage</h2>
           <p className="muted text-sm">
             {usage?.quota ? `Using ${formatBytes(usage.usage)} of ${formatBytes(usage.quota)} available to this site.` : 'Storage usage unavailable in this browser.'}
             {persisted === true && ' Storage is persistent (the browser will not clear it automatically).'}
@@ -162,7 +162,7 @@ export default function Settings() {
         </section>
 
         <section className="card space-y-3">
-          <h2 className="font-semibold">Backup</h2>
+          <h2 className="font-bold">Backup</h2>
           <label className="flex items-center gap-2 text-sm">
             <input type="checkbox" checked={withVideos} onChange={(e) => setWithVideos(e.target.checked)} />
             Include videos (much larger file)
@@ -175,7 +175,7 @@ export default function Settings() {
         </section>
 
         <section className="card space-y-3">
-          <h2 className="font-semibold text-red-600">Danger zone</h2>
+          <h2 className="font-bold text-rose-700 dark:text-rose-300">Danger zone</h2>
           <button
             className="btn-danger"
             onClick={async () => {

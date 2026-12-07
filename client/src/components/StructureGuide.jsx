@@ -20,7 +20,7 @@ export default function StructureGuide({ elapsedSec = 0, active = false }) {
           <li
             key={s.part}
             className={`flex gap-3 rounded-xl px-3 py-2 text-sm transition ${
-              now ? 'bg-brand-500 text-white shadow' : past ? 'text-stone-400 line-through dark:text-stone-600' : ''
+              now ? 'bg-lavender-200 text-lavender-950 shadow-soft dark:bg-lavender-400/25 dark:text-lavender-50' : past ? 'text-mist-400 line-through dark:text-mist-600' : ''
             }`}
           >
             <span className="w-20 shrink-0 font-mono text-xs leading-5 opacity-80">{fmt(s.from)}-{fmt(s.to)}</span>

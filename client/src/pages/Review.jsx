@@ -37,9 +37,9 @@ export default function Review() {
   const pastReviews = state.reviews.filter((r) => r.challengeId === challenge.id).sort((a, b) => b.weekStart.localeCompare(a.weekStart));
 
   return (
-    <div>
+    <div className="lg:mx-auto lg:max-w-3xl">
       <PageHeader title="Weekly review" subtitle={challenge.name} />
-      <div className="space-y-4 px-4">
+      <div className="space-y-4 px-4 lg:space-y-6 lg:px-0">
         {!unlocked && (
           <Notice tone="info">
             The weekly review unlocks after 7 completed days ({stats.totalDays}/7). Keep going — you can still see this week's numbers.
@@ -55,20 +55,20 @@ export default function Review() {
         </div>
 
         <div className="grid grid-cols-4 gap-2">
-          <Stat label="Days" value={`${days.length}/7`} />
-          <Stat label="Clarity" value={avg(days.map((d) => d.clarity))} />
-          <Stat label="Confid." value={avg(days.map((d) => d.confidence))} />
-          <Stat label="Fillers" value={avg(days.map((d) => d.fillerWords))} />
+          <Stat tone="lavender" label="Days" value={`${days.length}/7`} />
+          <Stat tone="peach" label="Clarity" value={avg(days.map((d) => d.clarity))} />
+          <Stat tone="sky" label="Confid." value={avg(days.map((d) => d.confidence))} />
+          <Stat tone="mint" label="Fillers" value={avg(days.map((d) => d.fillerWords))} />
         </div>
 
         {best && (
           <section className="card space-y-2 text-sm">
             <div>
-              <span className="font-semibold text-emerald-600">Best video:</span> {best.topic} <span className="muted">({formatDate(best.date)}, {score(best).toFixed(1)})</span>
+              <span className="font-semibold text-mint-700 dark:text-mint-300">Best video:</span> {best.topic} <span className="muted">({formatDate(best.date)}, {score(best).toFixed(1)})</span>
             </div>
             {weakest && (
               <div>
-                <span className="font-semibold text-amber-600">Weakest video:</span> {weakest.topic} <span className="muted">({formatDate(weakest.date)}, {score(weakest).toFixed(1)})</span>
+                <span className="font-semibold text-butter-700 dark:text-butter-300">Weakest video:</span> {weakest.topic} <span className="muted">({formatDate(weakest.date)}, {score(weakest).toFixed(1)})</span>
               </div>
             )}
             <p className="muted text-xs">Re-watch both under Progress → My videos. Notice what changed.</p>
@@ -96,7 +96,7 @@ export default function Review() {
               </div>
             ))}
             <button className="btn-primary w-full" type="submit">Save review</button>
-            {msg && <p className="text-center text-sm text-emerald-600">{msg}</p>}
+            {msg && <p className="text-center text-sm text-mint-700 dark:text-mint-300">{msg}</p>}
           </form>
         ) : null}
 
@@ -106,7 +106,7 @@ export default function Review() {
             <ul className="space-y-1 text-sm">
               {pastReviews.map((r) => (
                 <li key={r.weekStart}>
-                  <button className="text-brand-600 underline-offset-2 hover:underline" onClick={() => setWeek(r.weekStart)}>
+                  <button className="link" onClick={() => setWeek(r.weekStart)}>
                     Week of {formatDate(r.weekStart, { month: 'short', day: 'numeric', year: 'numeric' })}
                   </button>
                 </li>

@@ -219,28 +219,29 @@ export default function Recorder({ videoId, meta, onSaved, notes }) {
   const remaining = LIMIT_MS - elapsed;
 
   return (
-    <div className="space-y-4">
-      <div className="relative overflow-hidden rounded-2xl bg-stone-900">
+    <div className="space-y-4 lg:grid lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:items-start lg:gap-6 lg:space-y-0">
+      <div className="space-y-4">
+      <div className="relative overflow-hidden rounded-3xl bg-mist-900 shadow-soft dark:bg-mist-950">
         <video ref={previewRef} muted playsInline className={`aspect-video w-full -scale-x-100 object-cover ${camOn ? '' : 'hidden'}`} />
         {!camOn && (
-          <div className="flex aspect-video flex-col items-center justify-center gap-3 p-6 text-center text-stone-300">
+          <div className="flex aspect-video flex-col items-center justify-center gap-3 p-6 text-center text-mist-300">
             <svg viewBox="0 0 24 24" className="h-12 w-12" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M15 10l5-3v10l-5-3M3 6h12v12H3z" /></svg>
             <button className="btn-primary" onClick={startCamera} disabled={saving}>{saving ? 'Saving video…' : 'Turn on camera'}</button>
           </div>
         )}
         {camOn && (
           <div className="absolute inset-x-0 top-0 flex items-center justify-between p-3">
-            <span className={`rounded-full px-3 py-1 text-sm font-bold ${recording ? 'animate-pulse bg-red-600 text-white' : 'bg-black/60 text-white'}`}>
+            <span className={`rounded-full px-3 py-1 text-sm font-bold ${recording ? 'animate-pulse bg-rose-300 text-rose-950' : 'bg-white/80 text-mist-800'}`}>
               {recording ? '● REC' : 'Preview'}
             </span>
-            <span className={`rounded-full bg-black/60 px-3 py-1 font-mono text-3xl font-bold tabular-nums ${remaining < 30000 && recording ? 'text-red-400' : 'text-white'}`}>
+            <span className={`rounded-2xl bg-white/80 px-3 py-1 font-mono text-3xl font-bold tabular-nums ${remaining < 30000 && recording ? 'text-rose-600' : 'text-mist-900'}`}>
               {formatClock(recording ? remaining : LIMIT_MS)}
             </span>
           </div>
         )}
         {recording && (
-          <div className="absolute inset-x-0 bottom-0 h-1.5 bg-black/40">
-            <div className="h-full bg-brand-500" style={{ width: `${(elapsed / LIMIT_MS) * 100}%` }} />
+          <div className="absolute inset-x-0 bottom-0 h-2 bg-white/30">
+            <div className="h-full rounded-r-full bg-linear-to-r from-brand-300 to-rose-300" style={{ width: `${(elapsed / LIMIT_MS) * 100}%` }} />
           </div>
         )}
       </div>
@@ -267,12 +268,13 @@ export default function Recorder({ videoId, meta, onSaved, notes }) {
         </label>
       )}
       {recording && useSpeech && liveText && (
-        <p className="muted max-h-24 overflow-y-auto rounded-xl bg-stone-100 p-3 text-sm dark:bg-stone-800">{liveText}</p>
+        <p className="muted max-h-24 overflow-y-auto rounded-2xl bg-lavender-50 p-3 text-sm dark:bg-lavender-400/10">{liveText}</p>
       )}
+      </div>
 
-      <div className="card">
+      <div className="card lg:sticky lg:top-6">
         <div className="mb-2 flex items-center justify-between">
-          <h2 className="font-semibold">{showNotes ? 'Your notes' : 'Structure guide'}</h2>
+          <h2 className="font-bold">{showNotes ? 'Your notes' : 'Structure guide'}</h2>
           {notes && (
             <button className="btn-ghost min-h-0 px-2 py-1 text-xs" onClick={() => setShowNotes((s) => !s)}>
               {showNotes ? 'Show guide' : 'Show my notes'}

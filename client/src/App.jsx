@@ -56,7 +56,8 @@ export default function App() {
   useDailyReminder();
 
   return (
-    <div className="mx-auto min-h-dvh max-w-2xl pb-24">
+    <div className="min-h-dvh lg:pl-64">
+      <main className="mx-auto max-w-2xl pb-32 lg:max-w-6xl lg:px-6 lg:pb-12">
       <Routes>
         <Route path="/" element={<Today />} />
         <Route path="/study" element={<Study />} />
@@ -68,6 +69,7 @@ export default function App() {
         <Route path="/settings" element={<Settings />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      </main>
       <BottomNav />
     </div>
   );

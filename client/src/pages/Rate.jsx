@@ -16,7 +16,7 @@ function Slider({ id, label, value, onChange }) {
     <div>
       <div className="flex items-baseline justify-between">
         <label htmlFor={id} className="label">{label}</label>
-        <span className="text-2xl font-bold tabular-nums text-brand-600 dark:text-brand-400">{value}</span>
+        <span className="text-2xl font-bold tabular-nums text-brand-600 dark:text-brand-300">{value}</span>
       </div>
       <input id={id} type="range" min="1" max="5" step="1" value={value} onChange={(e) => onChange(Number(e.target.value))} className="w-full" />
       <div className="muted flex justify-between text-xs"><span>1</span><span>{GUIDE[id][value]}</span><span>5</span></div>
@@ -27,7 +27,7 @@ function Slider({ id, label, value, onChange }) {
 function Feedback({ fb }) {
   const parts = ['hook', 'points', 'example', 'recap'];
   return (
-    <div className="space-y-3 rounded-xl bg-stone-100 p-3 dark:bg-stone-800">
+    <div className="space-y-3 rounded-2xl bg-lavender-50 p-4 dark:bg-lavender-400/10">
       <div className="grid grid-cols-3 gap-2 text-center">
         <div><div className="text-xl font-bold">{fb.fillerWordCount}</div><div className="muted text-xs">filler words</div></div>
         <div><div className="text-xl font-bold">{fb.wordsPerMinute}</div><div className="muted text-xs">words / min</div></div>
@@ -35,7 +35,7 @@ function Feedback({ fb }) {
       </div>
       <div className="flex flex-wrap gap-1.5">
         {parts.map((p) => (
-          <span key={p} className={`rounded-full px-2 py-0.5 text-xs font-medium ${fb.structure?.[p] ? 'bg-emerald-200 text-emerald-900 dark:bg-emerald-900 dark:text-emerald-100' : 'bg-stone-200 text-stone-500 dark:bg-stone-700 dark:text-stone-400'}`}>
+          <span key={p} className={`rounded-full px-2 py-0.5 text-xs font-medium ${fb.structure?.[p] ? 'bg-mint-200 text-mint-900 dark:bg-mint-900 dark:text-mint-100' : 'bg-mist-200 text-mist-500 dark:bg-mist-700 dark:text-mist-400'}`}>
             {fb.structure?.[p] ? '✓' : '✗'} {p}
           </span>
         ))}
@@ -101,11 +101,13 @@ export default function Rate() {
   return (
     <div>
       <PageHeader title="Rate" subtitle={entry?.topic || 'How did it go?'} back="/" />
-      <form onSubmit={save} className="space-y-4 px-4">
+      <form onSubmit={save} className="space-y-4 px-4 lg:space-y-6 lg:px-0">
         {entry?.completed && <Notice tone="success">Today is already complete. Saving again updates your ratings.</Notice>}
         {!entry?.speakDone && !videoLink && <Notice tone="warn">You haven't recorded today's video yet. You can still rate, but try to speak first.</Notice>}
 
-        <section className="card space-y-5">
+        <div className="space-y-4 lg:grid lg:grid-cols-2 lg:items-start lg:gap-6 lg:space-y-0">
+        <div className="space-y-4">
+        <section className="card space-y-6">
           <Slider id="clarity" label="Clarity" value={clarity} onChange={setClarity} />
           <Slider id="confidence" label="Confidence" value={confidence} onChange={setConfidence} />
           <Slider id="fillerWords" label="Filler words (um, like)" value={fillerWords} onChange={setFillerWords} />
@@ -121,10 +123,11 @@ export default function Rate() {
             <input id="vlink" className="input" type="url" placeholder="https://youtu.be/…" value={videoLink} onChange={(e) => setVideoLink(e.target.value)} />
           </div>
         </section>
+        </div>
 
         <section className="card space-y-3">
           <div>
-            <h2 className="font-semibold">AI speaking feedback <span className="muted text-xs font-normal">(optional)</span></h2>
+            <h2 className="font-bold">AI speaking feedback <span className="muted text-xs font-normal">(optional)</span></h2>
             <p className="muted text-sm">Only the transcript text is sent to the server — your video stays on this device.</p>
           </div>
           <textarea
@@ -139,8 +142,9 @@ export default function Rate() {
           {fbError && <Notice tone="error">{fbError}</Notice>}
           {fb && <Feedback fb={fb} />}
         </section>
+        </div>
 
-        <button type="submit" className="btn-primary w-full py-4 text-base">
+        <button type="submit" className="btn-primary w-full py-4 text-base lg:mx-auto lg:flex lg:max-w-md">
           {entry?.completed ? 'Update ratings' : 'Save & complete today 🔥'}
         </button>
         <div className="pb-4" />
