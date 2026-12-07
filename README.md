@@ -22,7 +22,7 @@ Other commands:
 | Command | What it does |
 |---|---|
 | `npm test` | Server tests plus the streak engine unit tests |
-| `npm start` | Production build of the client, served with `vite preview`, plus the API |
+| `npm run prod` | Production build, served by the Express server on :4100 (like Render) |
 | `npm run topics` | Rebuilds `topicBank.json` from `scripts/build-topics.mjs` |
 
 ## Features
@@ -102,12 +102,20 @@ Teach-streak/
   scripts/build-topics.mjs
 ```
 
-## Deploying
+## Deploying to Render (free)
 
-- Client (Vercel/Netlify): `npm run build --prefix client`, publish `client/dist`, and add an SPA fallback to `index.html`. In the app, go to **Settings → Server URL** and enter your API's URL.
-- Server (Render/Railway): `npm start --prefix server`. Set the env vars there, plus `CORS_ORIGINS=https://your-frontend.app`.
-- Camera and notifications need HTTPS outside localhost. These hosts provide it.
+The server also serves the built app, so the whole thing runs as **one Render web service** with one HTTPS URL. HTTPS is required for the camera.
 
+1. Open **https://render.com/deploy?repo=https://github.com/rubi-dahal/Teach-streak** and sign in with GitHub.
+2. Render reads `render.yaml`. Leave the API key fields blank to use the offline topic bank, or paste your keys. Click **Apply**.
+3. Wait for the first build (about 2–4 minutes). Your app will be live at `https://teachstreak-xxxx.onrender.com`.
+
+Every push to `main` redeploys automatically. To add keys later, go to the service's **Environment** tab and add `ANTHROPIC_API_KEY`, or `GOOGLE_API_KEY` and `GOOGLE_CX`. Saving redeploys.
+
+Good to know:
+- Free services go to sleep after about 15 minutes without traffic. The next visit takes up to a minute to wake it up.
+- Videos and progress are stored in each visitor's own browser, not on Render. A sleep or redeploy never loses them. Use **Settings → Export** to move data between devices.
+- The setup is the same on any Node host (Railway, Fly, a VPS): build with `npm install && npm run build`, then start with `npm start`.
 ## Troubleshooting
 
 - **"Port 4100 is used by another program":** set a free `PORT` in `server/.env` (e.g. `PORT=4200`). The client picks it up automatically.

@@ -73,6 +73,7 @@ if (existsSync(dist)) {
   // Any other GET is a client-side route (/progress, /speak, ...): send the app.
   app.use((req, res, next) => {
     if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+    if (path.extname(req.path)) return res.status(404).end(); // missing file, not a page
     res.sendFile(path.join(dist, 'index.html'));
   });
 }
