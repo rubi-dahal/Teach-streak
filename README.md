@@ -113,6 +113,7 @@ Teach-streak/
 - **"Port 4100 is used by another program":** set a free `PORT` in `server/.env` (e.g. `PORT=4200`). The client picks it up automatically.
 - **"concurrently is not recognized" / "vite is not recognized":** packages are not installed. Run `npm install` in the project folder first.
 - **"Could not read package.json":** you are in the wrong folder. `cd` into the project folder (the one containing `client/` and `server/`).
+- **"Found another Vite dev process for this project":** TeachStreak is already running in another terminal. Open the URL it shows (http://localhost:5173), or press Ctrl+C in the old terminal and run `npm run dev` again.
 - **Page does not load:** use the URL Vite prints (5173, or 5174 if 5173 is busy). Stop old runs with Ctrl+C before starting again.
 - **PowerShell says running scripts is disabled:** run `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` once, or use `npm.cmd run dev`.
 - **Camera permission denied:** click the camera icon in the address bar, allow access, then press *Turn on camera* again.
