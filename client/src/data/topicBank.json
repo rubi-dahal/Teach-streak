@@ -1,0 +1,1570 @@
+{
+ "software": [
+  {
+   "title": "How computers execute a program",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Binary, bits and bytes",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "How the command line works",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Files, paths and permissions",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Variables, types and memory",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Control flow: if, loops and switch",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Functions and scope",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Recursion explained",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Big-O notation",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Arrays vs linked lists",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Hash tables",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Stacks and queues",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Trees and binary search trees",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Graphs and graph traversal (BFS/DFS)",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Heaps and priority queues",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Sorting algorithms compared",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Binary search",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Dynamic programming basics",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Greedy algorithms",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "Two pointers and sliding window technique",
+   "level": "beginner",
+   "why": "A foundation every developer uses daily."
+  },
+  {
+   "title": "What Git is and why it exists",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Git commits, the staging area and HEAD",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Git branching and merging",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Git rebase vs merge",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Resolving merge conflicts",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Pull requests and code review",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Git workflows: trunk-based vs GitFlow",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Semantic versioning",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Writing good commit messages",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "Git reset, revert and restore",
+   "level": "beginner",
+   "why": "Version control is the backbone of team software work."
+  },
+  {
+   "title": "What happens when you type a URL",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "How DNS works",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "TCP vs UDP",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "The HTTP request/response cycle",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "HTTP methods and status codes",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "How HTTP caching works",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "HTTPS and TLS handshakes",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "Cookies, sessions and local storage",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "CORS explained",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "How HTTP/2 and HTTP/3 differ",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "WebSockets and real-time apps",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "Content delivery networks (CDNs)",
+   "level": "beginner",
+   "why": "The web runs on these ideas; they come up in every web job."
+  },
+  {
+   "title": "Semantic HTML",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "The CSS box model",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "CSS Flexbox",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "CSS Grid",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Responsive design and media queries",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "The DOM and events",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "JavaScript closures",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "JavaScript promises and async/await",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "The JavaScript event loop",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "this, call, apply and bind",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Prototypes and classes in JavaScript",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "ES modules and bundlers",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "TypeScript basics",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "How React rendering works",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "React hooks: useState and useEffect",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "State management patterns",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Client-side routing",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Web accessibility (a11y) basics",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Core Web Vitals and web performance",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Progressive web apps",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "Forms and input validation",
+   "level": "beginner",
+   "why": "Core frontend knowledge that shows up in interviews and real projects."
+  },
+  {
+   "title": "What a REST API is",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Designing good REST endpoints",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "GraphQL vs REST",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "gRPC and protocol buffers",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Authentication vs authorization",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Password hashing (bcrypt, argon2)",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "JWTs explained",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "OAuth 2.0 and OpenID Connect",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "API rate limiting",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Pagination strategies",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Idempotency in APIs",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Webhooks",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Background jobs and queues",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Error handling and logging in APIs",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "API versioning",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Node.js event-driven architecture",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Middleware pattern",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Input validation and sanitisation",
+   "level": "intermediate",
+   "why": "Backend fundamentals that every API depends on."
+  },
+  {
+   "title": "Relational databases and tables",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "SQL SELECT, WHERE and ORDER BY",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "SQL joins",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "GROUP BY and aggregate functions",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Database normalisation",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Primary keys, foreign keys and constraints",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Database indexes",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Transactions and ACID",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Isolation levels",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Query plans and EXPLAIN",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "ORMs: pros and cons",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Database migrations",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "NoSQL: document, key-value, column, graph",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Redis and in-memory caching",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Full-text search basics",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Database replication",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Sharding and partitioning",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "N+1 query problem",
+   "level": "intermediate",
+   "why": "Data storage choices shape every system you build."
+  },
+  {
+   "title": "Why we write tests",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Unit tests vs integration tests vs end-to-end tests",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "The testing pyramid",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Test-driven development (TDD)",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Mocks, stubs and fakes",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Code coverage and its limits",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Snapshot testing",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Property-based testing",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Testing asynchronous code",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Contract testing for APIs",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Load and performance testing",
+   "level": "intermediate",
+   "why": "Testing is how professionals ship changes with confidence."
+  },
+  {
+   "title": "Clean code naming",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "DRY, KISS and YAGNI",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "SOLID: single responsibility principle",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "SOLID: open/closed principle",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "SOLID: Liskov substitution principle",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "SOLID: interface segregation principle",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "SOLID: dependency inversion principle",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Composition over inheritance",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Design pattern: Singleton",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Design pattern: Factory",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Design pattern: Observer",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Design pattern: Strategy",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Design pattern: Adapter",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Design pattern: Decorator",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Refactoring safely",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Code smells",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Functional programming basics",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Immutability",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Pure functions and side effects",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "Dependency injection",
+   "level": "intermediate",
+   "why": "Clean code and design principles separate juniors from seniors."
+  },
+  {
+   "title": "What DevOps means",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Continuous integration (CI)",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Continuous delivery and deployment (CD)",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "GitHub Actions basics",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Containers vs virtual machines",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Docker images and containers",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Writing a good Dockerfile",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Docker Compose",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Kubernetes basics: pods and deployments",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Kubernetes services and ingress",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Infrastructure as code (Terraform)",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Environment variables and secrets management",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Blue-green and canary deployments",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Feature flags",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Monitoring vs observability",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Logs, metrics and traces",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "SLIs, SLOs and SLAs",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "Incident response and postmortems",
+   "level": "intermediate",
+   "why": "Shipping and running software is half the job."
+  },
+  {
+   "title": "What cloud computing is (IaaS, PaaS, SaaS)",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Regions and availability zones",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Object storage (S3 and friends)",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Serverless functions",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Managed databases in the cloud",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Virtual private clouds and subnets",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Identity and access management (IAM)",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Autoscaling",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Cloud cost optimisation",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "Edge computing",
+   "level": "intermediate",
+   "why": "Cloud platforms host most modern applications."
+  },
+  {
+   "title": "OWASP Top 10 overview",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "SQL injection",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Cross-site scripting (XSS)",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Cross-site request forgery (CSRF)",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Secure password storage",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Principle of least privilege",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Symmetric vs asymmetric encryption",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Hashing vs encryption",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Public key infrastructure and certificates",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Secrets in code and how to avoid leaks",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Dependency vulnerabilities and supply chain security",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Threat modelling basics",
+   "level": "intermediate",
+   "why": "Security mistakes are expensive; these are the classics."
+  },
+  {
+   "title": "Scalability: vertical vs horizontal",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Load balancers",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Caching strategies (write-through, write-back, cache-aside)",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Cache invalidation",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "CAP theorem",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Consistency models",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Message queues and pub/sub",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Event-driven architecture",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Microservices vs monoliths",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "API gateways",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Service discovery",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Circuit breakers and retries",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Consistent hashing",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Distributed transactions and sagas",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Leader election and consensus (Raft)",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Designing a URL shortener",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Designing a chat application",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Designing a news feed",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Designing a rate limiter",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Back-of-the-envelope estimation",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "CQRS and event sourcing",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Database choice for a new system",
+   "level": "advanced",
+   "why": "System design questions are standard in mid and senior interviews."
+  },
+  {
+   "title": "Processes vs threads",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Concurrency vs parallelism",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Race conditions and locks",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Deadlocks",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Async I/O and event loops",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Memory management and garbage collection",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Virtual memory and paging",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Compilers vs interpreters",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "How a JIT compiler works",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "Unicode and character encodings",
+   "level": "advanced",
+   "why": "Operating system and concurrency knowledge makes you a stronger engineer."
+  },
+  {
+   "title": "How to read documentation effectively",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "How to debug systematically",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Estimating software tasks",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Writing a technical design doc",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Giving and receiving code review feedback",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Agile, Scrum and Kanban",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Writing a strong README",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Explaining technical ideas to non-engineers",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Building a developer portfolio",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  },
+  {
+   "title": "Preparing for technical interviews",
+   "level": "beginner",
+   "why": "Career skills that multiply the value of your technical work."
+  }
+ ],
+ "data": [
+  {
+   "title": "What machine learning is",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Supervised vs unsupervised learning",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Linear regression",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Logistic regression",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Decision trees and random forests",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Overfitting and regularisation",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Train, validation and test splits",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Precision, recall and F1",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Gradient descent",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Neural networks basics",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "How large language models work",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Embeddings and vector search",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Retrieval-augmented generation (RAG)",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Prompt engineering basics",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Data cleaning with pandas",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Exploratory data analysis",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Data visualisation principles",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "A/B testing and statistical significance",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "ETL vs ELT pipelines",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  },
+  {
+   "title": "Data warehouses vs data lakes",
+   "level": "intermediate",
+   "why": "Data skills are in demand across every industry."
+  }
+ ],
+ "english": [
+  {
+   "title": "Introduce yourself in 5 minutes",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Describe your daily routine",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Talk about your hometown",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Explain your favourite hobby",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Describe a person who inspires you",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Tell the story of a memorable trip",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Explain how to cook your favourite dish",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Describe your dream job",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Talk about a book or film you love",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Explain a skill you are learning",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Describe your ideal weekend",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Talk about a challenge you overcame",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Explain the pros and cons of social media",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Describe how technology changed your life",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Explain a tradition from your culture",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Talk about your goals for this year",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Give advice to your younger self",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Describe your favourite place to relax",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Explain why learning English matters to you",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Tell a funny story from your life",
+   "level": "beginner",
+   "why": "Practising this builds fluency and confidence."
+  },
+  {
+   "title": "Present a product as if pitching it",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Argue for and against remote work",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Explain a news story in simple words",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Describe a process step by step",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Compare two cities you know",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Persuade someone to start exercising",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Explain an idiom and use it in examples",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Talk about climate change solutions",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Answer \"Tell me about yourself\" for an interview",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Describe a mistake you learned from",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Explain the future of education",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Give a toast at a celebration",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Teach the difference between say, tell, speak and talk",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Explain the present perfect tense with examples",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Retell a historical event",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Describe a graph or chart aloud",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Negotiate a price politely",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Handle a customer complaint",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Summarise a podcast episode",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  },
+  {
+   "title": "Debate: is AI good for jobs?",
+   "level": "intermediate",
+   "why": "Useful structures for work and exams."
+  }
+ ],
+ "business": [
+  {
+   "title": "What a business model is",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "The business model canvas",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Value proposition design",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Revenue vs profit",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Reading an income statement",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Reading a balance sheet",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Cash flow and why businesses fail",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Unit economics: CAC and LTV",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Pricing strategies",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Market sizing (TAM, SAM, SOM)",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Customer segmentation",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "The marketing funnel",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "SWOT analysis",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Porter's five forces",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Competitive advantage and moats",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Product-market fit",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Minimum viable product (MVP)",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Lean startup method",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Growth loops vs funnels",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "Brand positioning",
+   "level": "beginner",
+   "why": "Core business literacy for any career."
+  },
+  {
+   "title": "OKRs and goal setting",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "KPIs that matter",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Hiring and team building",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Giving effective feedback",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Delegation",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Negotiation basics (BATNA)",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Stakeholder management",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Project management triangle",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Decision-making frameworks",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Running effective meetings",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Supply and demand",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Inflation and interest rates",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Venture capital and fundraising",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Bootstrapping a business",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Network effects",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Platform business models",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Subscription business models",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Customer retention and churn",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Sales pipeline basics",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  },
+  {
+   "title": "Business ethics",
+   "level": "intermediate",
+   "why": "Management and strategy ideas used in real decisions."
+  }
+ ]
+}
