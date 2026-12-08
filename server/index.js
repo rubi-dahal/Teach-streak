@@ -59,7 +59,7 @@ const feedbackLimiter = rateLimit({
 });
 
 app.get('/api/health', (_req, res) => {
-  res.json({ ok: true, engines: engineStatus(), defaultEngine: process.env.TOPIC_ENGINE || 'bank' });
+  res.json({ ok: true, engines: engineStatus(), defaultEngine: process.env.TOPIC_ENGINE || 'wikipedia' });
 });
 app.use('/api/topics', topicLimiter, topicsRouter);
 app.use('/api/feedback', feedbackLimiter, feedbackRouter);
@@ -105,5 +105,5 @@ app.listen(PORT, async (err) => {
   }
   const s = engineStatus();
   console.log(`TeachStreak server on http://localhost:${PORT}`);
-  console.log(`Engines: google=${s.google} claude=${s.claude} bank=${s.bank}`);
+  console.log(`Engines: claude=${s.claude} google=${s.google} wikipedia=${s.wikipedia} bank=${s.bank}`);
 });

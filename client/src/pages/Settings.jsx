@@ -128,8 +128,9 @@ export default function Settings() {
         <section className="card space-y-3">
           <h2 className="font-bold">Topic engine</h2>
           <select className="input" value={s.apiMode} onChange={(e) => setSettings({ apiMode: e.target.value })}>
-            <option value="claude">Claude with web search {health && !engineOk('claude') ? '(not configured on server)' : ''}</option>
-            <option value="google">Google Programmable Search {health && !engineOk('google') ? '(not configured on server)' : ''}</option>
+            <option value="claude">Claude with web search {health && !engineOk('claude') ? '(needs API key, uses Wikipedia until then)' : ''}</option>
+            <option value="google">Google Programmable Search {health && !engineOk('google') ? '(needs API key, uses Wikipedia until then)' : ''}</option>
+            <option value="wikipedia">Wikipedia (free, no key)</option>
             <option value="bank">Offline topic bank</option>
           </select>
           <div className="text-xs">
@@ -137,7 +138,7 @@ export default function Settings() {
               <span className="text-butter-700 dark:text-butter-300">Server not reachable ({healthErr}). Topics come from the built-in offline bank.</span>
             ) : health ? (
               <span className="muted">
-                Server online · Claude: {engineOk('claude') ? '✓' : '✗'} · Google: {engineOk('google') ? '✓' : '✗'} · Offline bank: ✓
+                Server online · Claude: {engineOk('claude') ? '✓' : '✗'} · Google: {engineOk('google') ? '✓' : '✗'} · Wikipedia: ✓ · Offline bank: ✓
               </span>
             ) : (
               <span className="muted">Checking server…</span>

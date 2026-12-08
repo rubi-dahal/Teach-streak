@@ -9,6 +9,7 @@ import { SourceLinks, Notice } from './ui.jsx';
 const ENGINE_LABEL = {
   'claude-web-search': 'Claude web search',
   'google-search': 'Google search',
+  'wikipedia-search': 'Wikipedia (free web search)',
   'topic-bank': 'offline topic bank',
   'browser-bank': 'offline topic bank (server not reachable)',
   custom: 'your topic list',
@@ -39,7 +40,7 @@ export default function TopicPicker({ challenge, entry, today, locked }) {
           const list = mine.length
             ? mine.slice(0, 3).map((t) => ({ title: t.title, why: 'From your own topic list.', level: challenge.level, sources: [] }))
             : localBankTopics({ field: challenge.field, level: challenge.level, done });
-          payload = { date: today, candidates: list, engine: mine.length ? 'custom' : 'topic-bank', fallbackReason: mine.length ? '' : 'Your custom list is empty, so these come from the topic bank.' };
+          payload = { date: today, candidates: list, engine: mine.length ? 'custom' : 'topic-bank', note: mine.length ? '' : 'Your custom list is empty, so these come from the topic bank.' };
         } else {
           const engine = challenge.topicMode === 'bank' ? 'bank' : state.settings.apiMode;
           try {
@@ -128,8 +129,9 @@ export default function TopicPicker({ challenge, entry, today, locked }) {
 
       {open && (
         <div className="mt-4 space-y-3 border-t border-mist-200 pt-4 dark:border-mist-800">
+          {cache?.note && cache?.date === today && <Notice tone="info">{cache.note}</Notice>}
           {cache?.fallbackReason && cache?.date === today && (
-            <Notice tone="warn">Using the offline topic bank: {cache.fallbackReason}</Notice>
+            <Notice tone="warn">Using the offline topic bank for now. {cache.fallbackReason}</Notice>
           )}
           {error && <Notice tone="error">{error}</Notice>}
           {loading && <p className="muted text-sm">Searching for fresh topics… (web search can take up to a minute)</p>}

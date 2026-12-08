@@ -28,7 +28,7 @@ Other commands:
 ## Features
 
 - **Today:** streak flame, milestone badges (7/30/90/180/365), today's topic with sources, and a Study → Speak → Rate checklist.
-- **Topic engine:** Claude with web search, Google Programmable Search, or the offline bank. You get 3 candidates per day and can pick one, hit *Surprise me*, or add your own. If you don't choose, the first candidate is picked for you. The day's topics are cached, so they still work offline. Topics you've already done are skipped.
+- **Topic engine:** Claude with web search, Google Programmable Search, Wikipedia (free, no key) or the offline bank. You get 3 candidates per day and can pick one, hit *Surprise me*, or add your own. If you don't choose, the first candidate is picked for you. The day's topics are cached, so they still work offline. Topics you've already done are skipped.
 - **Study:** a 60-minute timer based on timestamps, so it keeps correct time in the background and across reloads. Also source links and auto-saved notes.
 - **Speak:** camera preview, a big 5:00 countdown that auto-stops, a live structure guide (Hook, 3 points, Example, Recap), and your notes on hand. There's also an optional live transcript using browser speech-to-text.
 - **Saved videos:** see below.
@@ -56,10 +56,12 @@ Other commands:
 
 ## Connecting a topic engine (optional)
 
-Edit `server/.env` (copied from `.env.example`):
+Out of the box, topics come from **Wikipedia's free search** (no key, no cost): each day it finds 3 concept articles for your field and links them as sources. Speaking and English challenges use the built-in prompt list instead. If you pick Claude or Google in Settings without a key, the app says so and uses Wikipedia until a key is added.
+
+To use Claude or Google, edit `server/.env` (copied from `.env.example`):
 
 ```env
-TOPIC_ENGINE=claude      # google | claude | bank
+TOPIC_ENGINE=claude      # claude | google | wikipedia | bank
 ```
 
 **Claude (recommended).** Claude searches the web and returns 3 topics with sources. The same setup also powers AI speaking feedback. Use either sign-in:
@@ -75,7 +77,7 @@ The model is `claude-opus-5-5` with the web search tool and server-side refusal 
 2. At programmablesearchengine.google.com, create a search engine and copy its **Search Engine ID (cx)**.
 3. Set `GOOGLE_API_KEY=...` and `GOOGLE_CX=...`. Check Google's current free quota first.
 
-Restart `npm run dev`, then go to **Settings → Topic engine** and choose the engine. A green check means the server has it configured. If any engine fails, the app falls back to the offline bank, so you always get a topic.
+Restart `npm run dev`, then go to **Settings → Topic engine** and choose the engine. A green check means the server has it configured. Today's topics are cached, so after adding a key open **Change topic → New suggestions** to fetch fresh ones. If any engine fails, the app falls back to the offline bank, so you always get a topic.
 
 ## Safety and privacy
 

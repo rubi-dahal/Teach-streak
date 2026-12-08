@@ -45,3 +45,34 @@ test('extractJson handles fenced and bare JSON', () => {
   assert.deepEqual(extractJson('Here:\n```json\n{"a":1}\n```'), { a: 1 });
   assert.deepEqual(extractJson('text {"b":[1,2]} more'), { b: [1, 2] });
 });
+
+import { chooseEngine } from '../routes/topics.js';
+import { isGoodTitle, wikipediaSuits } from '../services/wikipediaSearch.js';
+
+test('engine choice: configured engine is used as asked', () => {
+  const status = { claude: true, google: false, wikipedia: true, bank: true };
+  assert.deepEqual(chooseEngine('claude', 'Software Engineering', status), { engine: 'claude' });
+});
+
+test('engine choice: missing key falls back to Wikipedia with a friendly note', () => {
+  const status = { claude: false, google: false, wikipedia: true, bank: true };
+  const r = chooseEngine('claude', 'Software Engineering', status);
+  assert.equal(r.engine, 'wikipedia');
+  assert.match(r.note, /Anthropic API key/);
+});
+
+test('engine choice: speaking challenges use the prompt bank', () => {
+  const status = { claude: false, google: false, wikipedia: true, bank: true };
+  assert.equal(chooseEngine('claude', 'English Speaking', status).engine, 'bank');
+  assert.equal(chooseEngine('wikipedia', 'Public speaking', status).engine, 'bank');
+  assert.equal(wikipediaSuits('Business'), true);
+});
+
+test('wikipedia titles: skip organisations, lists and the field itself', () => {
+  assert.equal(isGoodTitle('Software architecture', 'Software Engineering'), true);
+  assert.equal(isGoodTitle('Software engineering', 'Software Engineering'), false);
+  assert.equal(isGoodTitle('Software Engineering Institute', 'Software Engineering'), false);
+  assert.equal(isGoodTitle('History of software engineering', 'Software Engineering'), false);
+  assert.equal(isGoodTitle('List of programming languages', 'Software Engineering'), false);
+  assert.equal(isGoodTitle('Engineering', 'Software Engineering'), false);
+});

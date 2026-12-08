@@ -11,6 +11,7 @@ export function engineStatus() {
         process.env.ANTHROPIC_PROFILE ||
         process.env.CLAUDE_USE_ANT_PROFILE === 'true',
     ),
+    wikipedia: true, // free, no key
     bank: true,
   };
 }
